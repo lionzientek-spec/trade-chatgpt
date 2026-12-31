@@ -27,6 +27,7 @@ import net.minecraft.world.inventory.MerchantMenu;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.trading.MerchantOffer;
 import net.minecraft.world.level.ClipContext;
@@ -372,7 +373,7 @@ public class ClericTrader implements ClientModInitializer {
                 () -> {
                     if (mc.level.getBlockState(spot).isAir()) return true;
                     mc.gameMode.continueDestroyBlock(spot, Direction.UP);
-                    player.swing(InteractionHand.MAIN_HAND);
+                   player.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, false);
                     return false;
                 },
                 () -> {
