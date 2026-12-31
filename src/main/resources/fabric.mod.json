@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "clerictrader",
+  "version": "${version}",
+  "name": "Cleric Trader",
+  "description": "Client-side villager trading helper with configurable options.",
+  "authors": [
+    "ClericTrader"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.clerictrader.ClericTrader"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
