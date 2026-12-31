@@ -24,7 +24,7 @@ jobs:
       - name: Build JAR
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '9.8'
+          gradle-version: '9.2.1'
 
       - name: Compile Mod
         run: gradle build
